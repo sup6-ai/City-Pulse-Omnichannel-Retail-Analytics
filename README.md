@@ -42,31 +42,53 @@ City-Pulse-Omnichannel-Retail-Analytics/
 5. Generate KPIs and visualisations.
 6. Identify actionable business insights.
 
-Visualisations
+## Visualisations
 
-The project generates six visualisations to understand retail business performance.
+The project includes six visualisations generated using Matplotlib:
 
 1. City-wise Revenue
-
-
-
 2. Revenue by Product Category
-
-
-
 3. Monthly Revenue Trend
-
-
-
 4. Order Status Distribution
-
-
-
-5. Revenue by Customer Segment
-
-
-
+5. Customer Segment Revenue
 6. Delivery Days vs Customer Rating
+
+
+Visualisations
+
+![City Revenue](outputs/graphs/city_revenue.png)
+
+
+
+
+
+
+![Category Revenue](outputs/graphs/category_revenue.png)
+
+
+
+
+
+
+![Monthly Revenue](outputs/graphs/monthly_revenue.png)
+
+
+
+
+
+![Order Status](outputs/graphs/order_status.png)
+
+
+
+
+
+![Customer Segment](outputs/graphs/customer_segment.png)
+
+
+
+
+
+![Delivery Rating](outputs/graphs/delivery_rating.png)
 
 
 ## How to Run
